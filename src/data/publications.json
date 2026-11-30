@@ -813,7 +813,10 @@
   {
     "title": "Majorization, across the (Quantum) Universe",
     "year": 2019,
-    "authors": [],
+    "authors": [
+      "Guido Bellomo",
+      "Gustavo M. Bosyk"
+    ],
     "venue": "Quantum Worlds",
     "doi": "10.1017/9781108562218.018",
     "arxiv": null,
@@ -1858,6 +1861,20 @@
     "url": "https://doi.org/10.1103/physreva.84.056101"
   },
   {
+    "title": "Noise-assisted Multibit Storage Device",
+    "year": 2011,
+    "authors": [
+      "G. Bellomo",
+      "G.A. Patterson",
+      "P.I. Fierens",
+      "D.F. Grosz"
+    ],
+    "venue": "Physics Letters A",
+    "doi": "10.1016/j.physleta.2011.07.028",
+    "arxiv": null,
+    "url": "https://doi.org/10.1016/j.physleta.2011.07.028"
+  },
+  {
     "title": "On the effect of noise and electronics bandwidth on a stochastic-resonance memory device",
     "year": 2011,
     "authors": [
@@ -2131,14 +2148,5 @@
     "doi": "10.1016/s0304-3975(01)00170-0",
     "arxiv": null,
     "url": "https://doi.org/10.1016/s0304-3975(01)00170-0"
-  },
-  {
-    "title": "Noise-assisted Multibit Storage Device",
-    "year": 0,
-    "authors": [],
-    "venue": "Physics Letters A",
-    "doi": "10.1016/j.physleta.2011.07.028",
-    "arxiv": null,
-    "url": "https://doi.org/10.1016/j.physleta.2011.07.028"
   }
 ]
